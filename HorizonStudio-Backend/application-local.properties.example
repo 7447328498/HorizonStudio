@@ -1,0 +1,13 @@
+# Local development: set these as environment variables in your IDE / shell, for example:
+#
+# MYSQL_PASSWORD=your_mysql_password
+# JWT_SECRET=UseAtLeast32CharactersForYourLocalJwtSecretKey!!
+# APP_ADMIN_USERNAME=horizonstudio
+# APP_ADMIN_PASSWORD=your_secure_password
+#
+# Cloudinary (project image uploads). Override if you use a different cloud:
+# CLOUDINARY_CLOUD_NAME=...
+# CLOUDINARY_API_KEY=...
+# CLOUDINARY_API_SECRET=...
+#
+# Or run once: setx MYSQL_PASSWORD "..."   (Windows) / export MYSQL_PASSWORD=...  (Unix)
